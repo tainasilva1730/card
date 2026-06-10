@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --fundocinema: #000000; 
+    --fundocard: #00ff1aaa; 
+    --botaos: #00fd19; 
+    --brilho: #ffffff; 
+    --menu-bg: #00ff1aaa;
+}
+
+body {
+    background-color: var(--fundocinema);
+    color: rgb(255, 255, 255);
+    font-family: 'Roboto', sans-serif;
+}
+
+.menu {
+    position: sticky;
+    top: 0;
+    padding: 20px;
+    background-color: var(--menu-bg);
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.link {
+    text-decoration: none;
+    font-family: "Metal Mania", system-ui;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    color: #00fd19;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.link:hover {
+    color: rgb(255, 255, 255);
+    transform: scale(1.1);
+    text-shadow: 0 0 10px var(--brilho);
+}
+
+.vitrine {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    max-width: 1200px;
+    padding: 60px 20px;
+    gap: 20px;
+    margin: auto;
+}
+
+.heroi {
+    border: 3px solid var(--botaos);
+    padding: 25px;
+    border-radius: 12px;
+    background-color: var(--fundocard);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+    height: 600px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.heroi:hover {
+    transform: translateY(-10px);
+    border-color: var(--brilho);
+    box-shadow: 0 12px 25px #00fd19d3;
+}
+
+.heroi:hover .foto-heroi {
+    border-color: var(--brilho);
+}
+
+.foto-heroi {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border: 3px solid var(--botaos);
+    border-radius: 12px;
+    transition: border-color 0.3s ease;
+}
+
+.titulo {
+    font-family: "Metal Mania", system-ui;
+    letter-spacing: 3px;
+    font-size: 2rem;
+    color: var(--botaos);
+    text-align: center;
+    margin-top: 10px;
+}
+
+.botao {
+    background-color: var(--botaos);
+    font-family: "Metal Mania", system-ui;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    font-size: 18px;
+}
+
+.botao:hover {
+    background-color: var(--brilho);
+    color: #00fd199e;
+}
+
+.botao:active {
+    transform: scale(0.95);
+}
+
+.metal-mania-regular {
+    font-family: "Metal Mania", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
